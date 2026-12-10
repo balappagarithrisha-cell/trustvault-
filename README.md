@@ -12,11 +12,6 @@ https://trustvault-livid-nine.vercel.app
 
 
 
-\## Repository
-
-Private until the deadline (13 Dec 2026, 11:59 PM IST). Link added on the submission form.
-
-
 
 \## Stack
 
